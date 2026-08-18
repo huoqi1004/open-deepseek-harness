@@ -35,8 +35,8 @@ DeepSeek Harness 的 Windows 桌面封装版 —— 天穹安防团队二次开�
 
 ## 快速开始
 
-1. 在右侧 **Releases** 页面下载最新的 `DeepSeek-Harness-Setup-*.exe`（安装包超过 GitHub 仓库 100MB 文件限制，故通过 Release 资产分发，不直接入库）；
-2. 双击运行安装程序，按向导完成安装；安装完成后桌面与开始菜单会自动生成 "DeepSeek Harness" 快捷方式；
+1. 在右侧 **Releases** 页面下载最新版本的两个资产之一：`DeepSeek-Harness-Setup-*.exe`（安装版）或 `DeepSeek-Harness-Portable-*.exe`（免安装便携版）。安装包超过 GitHub 仓库 100MB 文件限制，故通过 Release 资产分发，不直接入库；
+2. 安装版：双击运行安装程序，按向导完成安装，桌面与开始菜单会自动生成 "DeepSeek Harness" 快捷方式；便携版：单文件免安装，直接双击 exe 即可运行；
 3. 双击快捷方式启动，首次启动会拉起内置后端服务，稍候即出现主界面；
 4. 打开应用后，可通过托盘菜单或主界面右上角入口进入设置面板，切换主题皮肤、外观模式、壁纸与动态背景特效。
 
